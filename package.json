@@ -1,0 +1,13 @@
+{
+  "name": "pi-slashkit",
+  "version": "0.1.0",
+  "description": "Extra slash commands for pi: session and context management that preserves your model and thinking settings",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
